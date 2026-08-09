@@ -1,0 +1,7 @@
+{
+  "name": "Basit Ali",
+  "age": 30,
+  "country": "Pakistan",
+  "skills": ["HTML", "CSS", "JavaScript", "PHP"],
+  "isEmployed": true
+}

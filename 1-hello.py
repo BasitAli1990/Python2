@@ -1,0 +1,7 @@
+print("Hello Basit Ali")
+print('Basit Ali')
+print(20+50)
+print("20+50")
+print("Hello World", "Welcome to Programming world", 80)
+print(10>6)
+print(10<5)
